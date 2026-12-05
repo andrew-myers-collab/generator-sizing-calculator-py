@@ -1,0 +1,5 @@
+[
+  {"name":"Generic small","ratedW":2000,"startingW":2200},
+  {"name":"Generic medium","ratedW":3500,"startingW":4375},
+  {"name":"Generic large","ratedW":7500,"startingW":9375}
+]

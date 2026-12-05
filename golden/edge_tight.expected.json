@@ -1,0 +1,73 @@
+{
+  "invalid": [],
+  "total": {
+    "runningW": 1800,
+    "startingW": 2000,
+    "peakW": 2000,
+    "surgeItem": "a"
+  },
+  "runningA": 7.5,
+  "peakA": 8.3,
+  "verdicts": [
+    {
+      "generator": "g",
+      "headroom": 0.8,
+      "status": "TIGHT",
+      "usableW": 1600,
+      "marginW": -200,
+      "reasons": [
+        "running 1800 W is above usable 1600 W (80% of 2000 W)"
+      ]
+    },
+    {
+      "generator": "g",
+      "headroom": 1,
+      "status": "OK",
+      "usableW": 2000,
+      "marginW": 200,
+      "reasons": []
+    },
+    {
+      "generator": "g",
+      "headroom": 0.5,
+      "status": "TIGHT",
+      "usableW": 1000,
+      "marginW": -800,
+      "reasons": [
+        "running 1800 W is above usable 1000 W (50% of 2000 W)"
+      ]
+    }
+  ],
+  "safety": [
+    {
+      "id": "SAFE-CO",
+      "text": "Run a portable generator outdoors only, far from doors, windows, and vents. Never run it in a garage, basement, or shed, even with the doors open. Carbon monoxide (CO) from a generator can kill within minutes.",
+      "source": "U.S. Consumer Product Safety Commission (CPSC), portable generator safety alerts"
+    },
+    {
+      "id": "SAFE-DIST",
+      "text": "Place the generator at least 20 feet from the house with the exhaust pointing away from the house.",
+      "source": "U.S. Consumer Product Safety Commission (CPSC), portable generator safety alerts"
+    },
+    {
+      "id": "SAFE-ALARM",
+      "text": "Use battery-powered or plug-in CO alarms in the home.",
+      "source": "U.S. Consumer Product Safety Commission (CPSC), portable generator safety alerts"
+    },
+    {
+      "id": "SAFE-BACKFEED",
+      "text": "Never plug a generator into a wall outlet or connect it to house wiring. This can send power back to the grid (backfeed) and kill utility workers and neighbors. Only a licensed electrician can add a code-compliant connection, and that is outside this tool.",
+      "source": "U.S. Department of Energy and local utility backfeed guidance; NFPA 70 (National Electrical Code), 2026 edition, Article 702, as the code the electrician follows"
+    },
+    {
+      "id": "SAFE-CORDS",
+      "text": "Connect appliances with outdoor-rated extension cords that are in good condition. Keep the generator dry. Let it cool before you refuel it. Store fuel outside living space.",
+      "source": "U.S. Consumer Product Safety Commission (CPSC), portable generator safety alerts"
+    },
+    {
+      "id": "SAFE-MEDICAL",
+      "text": "Do not depend on a generator alone for life-support or powered medical equipment. Talk to the device supplier and the utility about a backup plan.",
+      "source": "Device supplier and local electric utility (ask them directly)"
+    }
+  ]
+}

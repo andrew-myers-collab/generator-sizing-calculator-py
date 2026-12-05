@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "a",
+      "name": "a",
+      "runningW": 1800,
+      "startingW": 2000,
+      "qty": 1
+    }
+  ],
+  "generators": [
+    {
+      "name": "g",
+      "ratedW": 2000,
+      "startingW": 2200
+    }
+  ],
+  "headrooms": [
+    0.8,
+    1,
+    0.5
+  ],
+  "volts": 240
+}

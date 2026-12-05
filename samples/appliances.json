@@ -1,0 +1,16 @@
+[
+  {"id":"fridge","name":"Refrigerator","runningW":700,"startingW":2200,"qty":1},
+  {"id":"freezer","name":"Freezer","runningW":500,"startingW":2700,"qty":1},
+  {"id":"led","name":"LED lights (5 bulbs)","runningW":50,"startingW":50,"qty":1},
+  {"id":"chargers","name":"Phone chargers","runningW":25,"startingW":25,"qty":1},
+  {"id":"router","name":"Router","runningW":10,"startingW":10,"qty":1},
+  {"id":"laptop","name":"Laptop","runningW":65,"startingW":65,"qty":1},
+  {"id":"tv","name":"Television","runningW":120,"startingW":120,"qty":1},
+  {"id":"fan","name":"Fan","runningW":90,"startingW":90,"qty":1},
+  {"id":"heater","name":"Space heater (1500 W)","runningW":1500,"startingW":1500,"qty":1},
+  {"id":"microwave","name":"Microwave","runningW":1000,"startingW":1000,"qty":1},
+  {"id":"coffee","name":"Coffee maker","runningW":900,"startingW":900,"qty":1},
+  {"id":"sump","name":"Sump pump","runningW":800,"startingW":2400,"qty":1},
+  {"id":"well","name":"Well pump","runningW":1000,"startingW":3000,"qty":1},
+  {"id":"ac","name":"Window air conditioner","runningW":1200,"startingW":3600,"qty":1}
+]

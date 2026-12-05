@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "id": "heater",
+      "name": "Space heater (1500 W)",
+      "runningW": 1500,
+      "startingW": 1500,
+      "qty": 1
+    },
+    {
+      "id": "microwave",
+      "name": "Microwave",
+      "runningW": 1000,
+      "startingW": 1000,
+      "qty": 1
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee maker",
+      "runningW": 900,
+      "startingW": 900,
+      "qty": 1
+    },
+    {
+      "id": "sump",
+      "name": "Sump pump",
+      "runningW": 800,
+      "startingW": 2400,
+      "qty": 1
+    },
+    {
+      "id": "well",
+      "name": "Well pump",
+      "runningW": 1000,
+      "startingW": 3000,
+      "qty": 1
+    },
+    {
+      "id": "ac",
+      "name": "Window air conditioner",
+      "runningW": 1200,
+      "startingW": 3600,
+      "qty": 1
+    }
+  ],
+  "generators": [
+    {
+      "name": "Generic small",
+      "ratedW": 2000,
+      "startingW": 2200
+    },
+    {
+      "name": "Generic medium",
+      "ratedW": 3500,
+      "startingW": 4375
+    },
+    {
+      "name": "Generic large",
+      "ratedW": 7500,
+      "startingW": 9375
+    }
+  ]
+}

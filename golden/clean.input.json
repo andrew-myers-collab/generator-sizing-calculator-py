@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "id": "fridge",
+      "name": "Refrigerator",
+      "runningW": 700,
+      "startingW": 2200,
+      "qty": 1
+    },
+    {
+      "id": "freezer",
+      "name": "Freezer",
+      "runningW": 500,
+      "startingW": 2700,
+      "qty": 1
+    },
+    {
+      "id": "led",
+      "name": "LED lights (5 bulbs)",
+      "runningW": 50,
+      "startingW": 50,
+      "qty": 1
+    },
+    {
+      "id": "router",
+      "name": "Router",
+      "runningW": 10,
+      "startingW": 10,
+      "qty": 1
+    },
+    {
+      "id": "fan",
+      "name": "Fan",
+      "runningW": 90,
+      "startingW": 90,
+      "qty": 1
+    }
+  ],
+  "generators": [
+    {
+      "name": "Generic small",
+      "ratedW": 2000,
+      "startingW": 2200
+    },
+    {
+      "name": "Generic medium",
+      "ratedW": 3500,
+      "startingW": 4375
+    },
+    {
+      "name": "Generic large",
+      "ratedW": 7500,
+      "startingW": 9375
+    }
+  ]
+}

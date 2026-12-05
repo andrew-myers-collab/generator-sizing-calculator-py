@@ -1,0 +1,12 @@
+Selection: Refrigerator, Freezer, LED lights (5 bulbs), Router, Fan
+Running 1350 W   Peak 3550 W (surge: Freezer)   Running 11.3 A
+2000/2200 W  TOO_SMALL  starting 3550 W is above 2200 W
+3500/4375 W  OK         margin 1450 W
+7500/9375 W  OK         margin 4650 W
+SAFETY (6 statements)
+- Run a portable generator outdoors only, far from doors, windows, and vents. Never run it in a garage, basement, or shed, even with the doors open. Carbon monoxide (CO) from a generator can kill within minutes. [U.S. Consumer Product Safety Commission (CPSC), portable generator safety alerts]
+- Place the generator at least 20 feet from the house with the exhaust pointing away from the house. [U.S. Consumer Product Safety Commission (CPSC), portable generator safety alerts]
+- Use battery-powered or plug-in CO alarms in the home. [U.S. Consumer Product Safety Commission (CPSC), portable generator safety alerts]
+- Never plug a generator into a wall outlet or connect it to house wiring. This can send power back to the grid (backfeed) and kill utility workers and neighbors. Only a licensed electrician can add a code-compliant connection, and that is outside this tool. [U.S. Department of Energy and local utility backfeed guidance; NFPA 70 (National Electrical Code), 2026 edition, Article 702, as the code the electrician follows]
+- Connect appliances with outdoor-rated extension cords that are in good condition. Keep the generator dry. Let it cool before you refuel it. Store fuel outside living space. [U.S. Consumer Product Safety Commission (CPSC), portable generator safety alerts]
+- Do not depend on a generator alone for life-support or powered medical equipment. Talk to the device supplier and the utility about a backup plan. [Device supplier and local electric utility (ask them directly)]

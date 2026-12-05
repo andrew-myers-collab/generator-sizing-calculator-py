@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "id": "ok1",
+      "name": "ok1",
+      "runningW": 700,
+      "startingW": 2200,
+      "qty": 1
+    },
+    {
+      "id": "",
+      "name": " ",
+      "runningW": 100,
+      "startingW": 100,
+      "qty": 1
+    },
+    {
+      "id": "badw",
+      "name": "badw",
+      "runningW": 20001,
+      "startingW": 20001,
+      "qty": 1
+    },
+    {
+      "id": "frac",
+      "name": "frac",
+      "runningW": 10.5,
+      "startingW": 20,
+      "qty": 1
+    },
+    {
+      "id": "low",
+      "name": "low",
+      "runningW": 500,
+      "startingW": 400,
+      "qty": 1
+    },
+    {
+      "id": "q0",
+      "name": "q0",
+      "runningW": 1,
+      "startingW": 1,
+      "qty": 0
+    },
+    {
+      "id": "q21",
+      "name": "q21",
+      "runningW": 1,
+      "startingW": 1,
+      "qty": 21
+    },
+    {
+      "id": "off",
+      "name": "off",
+      "runningW": 900,
+      "startingW": 2000,
+      "qty": 1,
+      "ticked": false
+    },
+    {
+      "id": "motor",
+      "name": "motor",
+      "runningW": 300,
+      "startingW": 900,
+      "qty": 2
+    }
+  ],
+  "generators": [
+    {
+      "name": "Generic small",
+      "ratedW": 2000,
+      "startingW": 2200
+    },
+    {
+      "name": "Generic medium",
+      "ratedW": 3500,
+      "startingW": 4375
+    },
+    {
+      "name": "Generic large",
+      "ratedW": 7500,
+      "startingW": 9375
+    }
+  ]
+}
